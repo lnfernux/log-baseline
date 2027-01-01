@@ -1,6 +1,6 @@
 {
   "source": "https://api.loganalytics.io/v1/metadata",
-  "observedOn": "2026-11-16",
+  "observedOn": "2027-01-01",
   "tables": [
     {
       "name": "AACAudit",
@@ -4221,6 +4221,12 @@
       "description": "Network connections or sessions such as those logged by firewalls, Wire Data, NSG, Netflow, proxy systems and web security gateways."
     },
     {
+      "name": "NeuroShieldFindings",
+      "tableType": "Microsoft",
+      "tableAPIState": "Any",
+      "description": "Finding creation and material update events emitted by NeuroShield. Use these logs to investigate vulnerability findings on protected virtual machines. These events are not a complete inventory or a complete finding lifecycle history."
+    },
+    {
       "name": "NginxUpstreamUpdateLogs",
       "tableType": "Microsoft",
       "tableAPIState": "Any",
@@ -5191,6 +5197,12 @@
       "tableType": "Microsoft",
       "tableAPIState": "Any",
       "description": "Information about the wait states encountered during execution of a SQL request/query in an Azure Synapse dedicated SQL pool, including locks and waits on transmission queues."
+    },
+    {
+      "name": "SyntheticMediaDetectionEvents",
+      "tableType": "Microsoft",
+      "tableAPIState": "Any",
+      "description": "Synthetic media detection events from Microsoft Defender for Office 365."
     },
     {
       "name": "Syslog",

@@ -1,33 +1,27 @@
 # Microsoft Sentinel table catalog review
 
-Observed: 2026-11-16
+Observed: 2027-01-01
 Source: https://api.loganalytics.io/v1/metadata
-Previous tables: 945
-Current tables: 948
-Added: 3
+Previous tables: 948
+Current tables: 950
+Added: 2
 Removed from catalog: 0
 
 A table disappearing from this catalog does not prove that the service or table was removed. Confirm every change against public documentation before editing the baseline.
 
 ## Added tables
 
-### EdgeSecurityEvents
+### NeuroShieldFindings
 
 - Type: Microsoft
 - API state: Any
-- Description: Security events reported by Microsoft Edge for Business.
+- Description: Finding creation and material update events emitted by NeuroShield. Use these logs to investigate vulnerability findings on protected virtual machines. These events are not a complete inventory or a complete finding lifecycle history.
 
-### ODSPFiles
-
-- Type: Microsoft
-- API state: Any
-- Description: Asset inventory records for ODSPFiles.
-
-### PartnerRiskEvents
+### SyntheticMediaDetectionEvents
 
 - Type: Microsoft
 - API state: Any
-- Description: Normalized third-party partner security alert and risk signal records for Unified Agent Risk.
+- Description: Synthetic media detection events from Microsoft Defender for Office 365.
 
 ## Removed from catalog
 
